@@ -1,2 +1,3 @@
-# korots-barbearia-ca6463
-Barbearia em Jardim Vergueiro, Sorocaba - site oficial
+# Korots Barbearia
+
+Site gerado com dados publicos do Google Maps. Layout: Barbearia.
